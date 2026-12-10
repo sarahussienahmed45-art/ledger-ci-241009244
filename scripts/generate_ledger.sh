@@ -92,10 +92,4 @@ done
 
     done | sort
 
-} > REPORT.md
-
-cat REPORT.md
-
-if [[ -n "${GITHUB_STEP_SUMMARY:-}" ]]; then
-    cat REPORT.md >> "$GITHUB_STEP_SUMMARY"
-fi
+}
